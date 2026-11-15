@@ -1,0 +1,204 @@
+/* =========================================
+   Tema Sistem Perpustakaan (di atas Bootstrap 5)
+   ========================================= */
+:root {
+    --bs-primary: #0f766e;
+    --bs-primary-rgb: 15, 118, 110;
+    --bs-link-color: #0f766e;
+    --bs-link-color-rgb: 15, 118, 110;
+    --bs-link-hover-color: #115e59;
+    --bs-border-radius: .5rem;
+}
+
+body {
+    background: #f4f7f6;
+    color: #1f2937;
+}
+
+/* Tombol */
+.btn-primary {
+    --bs-btn-bg: #0f766e;
+    --bs-btn-border-color: #0f766e;
+    --bs-btn-hover-bg: #115e59;
+    --bs-btn-hover-border-color: #115e59;
+    --bs-btn-active-bg: #134e4a;
+    --bs-btn-active-border-color: #134e4a;
+    --bs-btn-disabled-bg: #0f766e;
+    --bs-btn-disabled-border-color: #0f766e;
+}
+
+.btn-outline-primary {
+    --bs-btn-color: #0f766e;
+    --bs-btn-border-color: #0f766e;
+    --bs-btn-hover-bg: #0f766e;
+    --bs-btn-hover-border-color: #0f766e;
+    --bs-btn-active-bg: #115e59;
+}
+
+/* Efek hover tombol: sedikit naik */
+.btn {
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, .08);
+}
+
+/* Input form */
+.form-control:focus,
+.form-select:focus {
+    border-color: #5eb8ae;
+    box-shadow: 0 0 0 .2rem rgba(15, 118, 110, .15);
+}
+
+/* Navbar */
+.navbar-brand .logo {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    background: #0f766e;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar .nav-link {
+    color: #6b7280;
+    border-radius: .5rem;
+    padding: .45rem .8rem !important;
+}
+
+.navbar .nav-link:hover {
+    color: #111827;
+    background: #eef2f1;
+}
+
+.navbar .nav-link.active {
+    color: #0f766e;
+    background: #e6f4f2;
+    font-weight: 600;
+}
+
+/* Kartu */
+.card {
+    border: 1px solid #e5e7eb;
+    border-radius: .75rem;
+}
+
+.card-header {
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.stat-card {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(15, 118, 110, .12);
+}
+
+.icon-box {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.icon-box.teal { background: #e6f4f2; color: #0f766e; }
+.icon-box.amber { background: #fef3c7; color: #b45309; }
+.icon-box.rose { background: #ffe4e6; color: #be123c; }
+
+/* Badge role */
+.badge-role {
+    font-weight: 500;
+    letter-spacing: .02em;
+}
+
+.badge-role.admin { background: #0f766e; color: #fff; }
+.badge-role.petugas { background: #e0e7ff; color: #3730a3; }
+
+/* Tabel */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    font-size: .75rem;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: .03em;
+    background: #f8faf9;
+    white-space: nowrap;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+    padding: .75rem 1rem;
+}
+
+.table-hover tbody tr:hover > * {
+    background-color: #f0f9f8;
+}
+
+.kode-buku {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: .85rem;
+    color: #0f766e;
+}
+
+/* Data kosong */
+.empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #6b7280;
+}
+
+.empty-state i {
+    font-size: 2.5rem;
+    color: #9ca3af;
+}
+
+/* Halaman login / register */
+.auth-page {
+    background: linear-gradient(135deg, #e6f4f2 0%, #f4f7f6 60%);
+}
+
+.auth-logo {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #0f766e;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+}
+
+/* Responsif: layar kecil */
+@media (max-width: 576px) {
+    .page-title h4 {
+        font-size: 1.15rem;
+    }
+
+    .table td,
+    .table th {
+        padding: .6rem .5rem;
+        font-size: .875rem;
+    }
+
+    #search-wrapper {
+        max-width: 100% !important;
+        width: 100%;
+    }
+}
